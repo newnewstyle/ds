@@ -1,0 +1,68 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ["./src/**/*.{html,js,ts,jsx,tsx}"],
+  theme: {
+    extend: {
+      colors: {
+        // ── Primitives: Brand Blue ──────────────────────────
+        "brand-blue": {
+          50:  "#eff6ff",
+          100: "#dbeafe",
+          200: "#bfdbfe",
+          300: "#93c5fd",
+          400: "#60a5fa",
+          500: "#3b82f6",
+          600: "#2563eb",
+          700: "#1d4ed8",
+          800: "#1e40af",
+          900: "#1e3a8a",
+          950: "#172554",
+        },
+        // ── Primitives: Neutral ─────────────────────────────
+        neutral: {
+          50:  "#f8fafc",
+          100: "#f1f5f9",
+          200: "#e2e8f0",
+          300: "#cbd5e1",
+          400: "#94a3b8",
+          500: "#64748b",
+          600: "#475569",
+          700: "#334155",
+          800: "#1e293b",
+          900: "#0f172a",
+          950: "#020617",
+        },
+        // ── Semantic (shadcn-aligned) ────────────────────────
+        background:             "var(--color-background)",
+        foreground:             "var(--color-foreground)",
+        card:                   "var(--color-card)",
+        "card-foreground":      "var(--color-card-foreground)",
+        popover:                "var(--color-popover)",
+        "popover-foreground":   "var(--color-popover-foreground)",
+        primary:                "var(--color-primary)",
+        "primary-foreground":   "var(--color-primary-foreground)",
+        secondary:              "var(--color-secondary)",
+        "secondary-foreground": "var(--color-secondary-foreground)",
+        muted:                  "var(--color-muted)",
+        "muted-foreground":     "var(--color-muted-foreground)",
+        accent:                 "var(--color-accent)",
+        "accent-foreground":    "var(--color-accent-foreground)",
+        destructive:            "var(--color-destructive)",
+        "destructive-foreground": "var(--color-destructive-foreground)",
+        success:                "var(--color-success)",
+        "success-foreground":   "var(--color-success-foreground)",
+        warning:                "var(--color-warning)",
+        "warning-foreground":   "var(--color-warning-foreground)",
+        border:                 "var(--color-border)",
+        input:                  "var(--color-input)",
+        ring:                   "var(--color-ring)",
+      },
+      borderRadius: {
+        lg: "0.5rem",
+        md: "0.375rem",
+        sm: "0.25rem",
+      },
+    },
+  },
+  plugins: [],
+};

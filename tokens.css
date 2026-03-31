@@ -1,0 +1,115 @@
+/* ============================================================
+   Brand Design Tokens — based on Tailwind Blue + shadcn/ui
+   ============================================================ */
+
+/* ── Primitives: Brand Blue (Tailwind) ──────────────────── */
+:root {
+  --brand-blue-50:  #eff6ff;
+  --brand-blue-100: #dbeafe;
+  --brand-blue-200: #bfdbfe;
+  --brand-blue-300: #93c5fd;
+  --brand-blue-400: #60a5fa;
+  --brand-blue-500: #3b82f6;
+  --brand-blue-600: #2563eb;
+  --brand-blue-700: #1d4ed8;
+  --brand-blue-800: #1e40af;
+  --brand-blue-900: #1e3a8a;
+  --brand-blue-950: #172554;
+
+  /* ── Primitives: Neutral (Tailwind Slate) ─────────────── */
+  --neutral-50:  #f8fafc;
+  --neutral-100: #f1f5f9;
+  --neutral-200: #e2e8f0;
+  --neutral-300: #cbd5e1;
+  --neutral-400: #94a3b8;
+  --neutral-500: #64748b;
+  --neutral-600: #475569;
+  --neutral-700: #334155;
+  --neutral-800: #1e293b;
+  --neutral-900: #0f172a;
+  --neutral-950: #020617;
+
+  /* ── Primitives: Feedback — Success (Green) ───────────── */
+  --feedback-success-50:  #f0fdf4;
+  --feedback-success-500: #22c55e;
+  --feedback-success-600: #16a34a;
+  --feedback-success-900: #14532d;
+
+  /* ── Primitives: Feedback — Error (Red) ──────────────── */
+  --feedback-error-50:  #fef2f2;
+  --feedback-error-500: #ef4444;
+  --feedback-error-600: #dc2626;
+  --feedback-error-900: #7f1d1d;
+
+  /* ── Primitives: Feedback — Warning (Yellow) ─────────── */
+  --feedback-warning-50:  #fefce8;
+  --feedback-warning-400: #facc15;
+  --feedback-warning-500: #eab308;
+  --feedback-warning-900: #713f12;
+
+  /* ── Primitives: Base ─────────────────────────────────── */
+  --base-white: #ffffff;
+  --base-black: #000000;
+}
+
+/* ── Semantic — Light Mode (default) ────────────────────── */
+:root {
+  --color-background:             var(--base-white);
+  --color-foreground:             var(--neutral-900);
+  --color-card:                   var(--base-white);
+  --color-card-foreground:        var(--neutral-900);
+  --color-popover:                var(--base-white);
+  --color-popover-foreground:     var(--neutral-900);
+
+  --color-primary:                var(--brand-blue-500);
+  --color-primary-foreground:     var(--base-white);
+  --color-secondary:              var(--neutral-100);
+  --color-secondary-foreground:   var(--neutral-800);
+  --color-muted:                  var(--neutral-100);
+  --color-muted-foreground:       var(--neutral-500);
+  --color-accent:                 var(--neutral-100);
+  --color-accent-foreground:      var(--neutral-800);
+
+  --color-destructive:            var(--feedback-error-500);
+  --color-destructive-foreground: var(--base-white);
+  --color-success:                var(--feedback-success-500);
+  --color-success-foreground:     var(--base-white);
+  --color-warning:                var(--feedback-warning-500);
+  --color-warning-foreground:     var(--neutral-900);
+
+  --color-border:                 var(--neutral-200);
+  --color-input:                  var(--neutral-200);
+  --color-ring:                   var(--brand-blue-500);
+}
+
+/* ── Semantic — Dark Mode ────────────────────────────────── */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background:             var(--neutral-950);
+    --color-foreground:             var(--neutral-50);
+    --color-card:                   var(--neutral-900);
+    --color-card-foreground:        var(--neutral-50);
+    --color-popover:                var(--neutral-900);
+    --color-popover-foreground:     var(--neutral-50);
+
+    --color-primary:                var(--brand-blue-400);
+    --color-primary-foreground:     var(--neutral-950);
+    --color-secondary:              var(--neutral-800);
+    --color-secondary-foreground:   var(--neutral-50);
+    --color-muted:                  var(--neutral-800);
+    --color-muted-foreground:       var(--neutral-400);
+    --color-accent:                 var(--neutral-800);
+    --color-accent-foreground:      var(--neutral-50);
+
+    --color-destructive:            var(--feedback-error-900);
+    --color-destructive-foreground: var(--neutral-50);
+    --color-success:                var(--feedback-success-600);
+    --color-success-foreground:     var(--neutral-50);
+    --color-warning:                var(--feedback-warning-400);
+    --color-warning-foreground:     var(--neutral-950);
+
+    --color-border:                 var(--neutral-800);
+    --color-input:                  var(--neutral-800);
+    --color-ring:                   var(--brand-blue-600);
+  }
+}
